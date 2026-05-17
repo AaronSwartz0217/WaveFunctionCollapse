@@ -1,0 +1,7 @@
+corner 2, connection 2, corner 3, transition 0, skew 0, vias 1, track 0, 
+substrate 0, track 0, substrate 0, track 0, skew 3, track 1, skew 1, 
+corner 1, connection 0, corner 0, transition 2, track 0, vias 3, skew 2, 
+connection 1, component 0, connection 3, bridge 1, t 3, vias 3, dskew 0, 
+connection 1, component 0, connection 3, bridge 1, skew 1, vias 3, dskew 0, 
+connection 1, component 0, connection 3, bridge 1, track 1, vias 1, skew 0, 
+connection 1, component 0, connection 3, bridge 1, skew 2, substrate 0, skew 3, 

@@ -1,0 +1,6 @@
+grass 0, cliffcorner 0, cliff 2, cliffturn 2, grass 0, cliffturn 3, 
+cliffcorner 2, grass 0, grass 0, cliff 1, grass 0, cliff 3, 
+cliff 3, grass 0, cliffcorner 3, cliffturn 1, grass 0, cliff 3, 
+cliffcorner 1, grass 0, cliff 1, grass 0, cliffturn 3, cliffcorner 1, 
+grass 0, grass 0, cliff 1, grass 0, cliff 3, grass 0, 
+grass 0, cliffcorner 3, cliffturn 1, grass 0, cliff 3, roadturn 3, 
